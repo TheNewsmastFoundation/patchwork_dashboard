@@ -59,7 +59,7 @@ env:
   # Findout
   FINDOUT_HARBOR_REGISTRY: 17559c34.c1.bhs5.container-registry.ovh.net
   FINDOUT_HARBOR_PROJECT: findout
-  FINDOUT_HARBOR_USERNAME: robot$findout
+  FINDOUT_HARBOR_USERNAME: robot$findout+findout
   FINDOUT_DASHBOARD_IMAGE_TAG: dashboard-${{ github.sha }}
   # Newsmast
   NEWSMAST_HARBOR_REGISTRY: 44eda7q3.gra7.container-registry.ovh.net
